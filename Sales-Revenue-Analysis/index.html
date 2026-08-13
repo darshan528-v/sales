@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sales & Revenue Analysis Dashboard — Interactive data visualization of 2024 sales data across categories, regions, and products." />
+  <title>Sales & Revenue Analysis Dashboard | 2024</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- CDN Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════
+     LOADING OVERLAY
+════════════════════════════════════════════════════════ -->
+<div id="loading-overlay">
+  <div class="loader-logo">📊</div>
+  <div class="loader-text">Loading Dashboard…</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════
+     APP WRAPPER
+════════════════════════════════════════════════════════ -->
+<div class="app-wrapper">
+
+  <!-- ──────────── SIDEBAR ──────────── -->
+  <aside class="sidebar" role="complementary" aria-label="Dashboard sidebar">
+
+    <!-- Logo -->
+    <div class="sidebar-logo">
+      <div class="logo-mark">
+        <div class="logo-icon" aria-hidden="true">📊</div>
+        <div class="logo-text">
+          <strong>SalesIQ</strong>
+          <span>Revenue Analytics</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="sidebar-nav" aria-label="Dashboard navigation">
+      <div class="nav-section-label">Views</div>
+      <a href="#kpi-section"       class="nav-item active" id="nav-overview">
+        <span class="nav-icon" aria-hidden="true">🏠</span> Overview
+      </a>
+      <a href="#charts-section"    class="nav-item" id="nav-charts">
+        <span class="nav-icon" aria-hidden="true">📈</span> Charts
+      </a>
+      <a href="#insights-section"  class="nav-item" id="nav-insights">
+        <span class="nav-icon" aria-hidden="true">💡</span> Insights
+      </a>
+      <a href="#table-section"     class="nav-item" id="nav-data">
+        <span class="nav-icon" aria-hidden="true">🗂️</span> Data Table
+      </a>
+    </nav>
+
+    <!-- ──── FILTER PANEL ──── -->
+    <div class="filter-panel" aria-label="Data filters">
+      <div class="filter-panel-title">🔍 Filters &amp; Slicers</div>
+
+      <!-- Date Range -->
+      <div class="filter-group">
+        <label class="filter-label">Date Range</label>
+        <div class="date-range-row">
+          <input type="date" id="filter-date-from" class="filter-input" aria-label="Filter from date" />
+          <input type="date" id="filter-date-to"   class="filter-input" aria-label="Filter to date" />
+        </div>
+      </div>
+
+      <!-- Category -->
+      <div class="filter-group">
+        <label class="filter-label" for="filter-category">Category</label>
+        <div class="filter-select-wrapper">
+          <select id="filter-category" class="filter-select" aria-label="Filter by category">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Region -->
+      <div class="filter-group">
+        <label class="filter-label" for="filter-region">Region</label>
+        <div class="filter-select-wrapper">
+          <select id="filter-region" class="filter-select" aria-label="Filter by region">
+            <option value="">All Regions</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Country -->
+      <div class="filter-group">
+        <label class="filter-label" for="filter-country">Country</label>
+        <div class="filter-select-wrapper">
+          <select id="filter-country" class="filter-select" aria-label="Filter by country">
+            <option value="">All Countries</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="btn-reset" class="btn-reset" aria-label="Reset all filters">↺ Reset Filters</button>
+    </div>
+
+    <footer class="sidebar-footer">
+      <strong>Sales &amp; Revenue Analysis</strong><br />
+      Dataset: Jan – Dec 2024<br />
+      500 synthetic transactions
+    </footer>
+  </aside>
+
+  <!-- ──────────── MAIN CONTENT ──────────── -->
+  <main class="main-content" id="main-content">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="topbar-title">Sales &amp; Revenue Analysis Dashboard</div>
+        <div class="topbar-sub">2024 Full-Year Performance Report</div>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-badge" id="record-count">500 records</div>
+        <div class="topbar-date" id="topbar-date"></div>
+        <label class="file-import">
+          <input id="file-input" type="file" accept=".csv,.xlsx,.xls" />
+          <span class="file-import-label">Import</span>
+        </label>
+      </div>
+    </header>
+
+    <div class="content-area">
+
+      <!-- ── KPI Cards ─────────────────────────────────────────── -->
+      <section id="kpi-section" aria-labelledby="kpi-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--indigo)"></div>
+          <h1 class="section-title" id="kpi-heading">Key Performance Indicators</h1>
+        </div>
+        <div id="kpi-grid" role="list" aria-label="KPI cards">
+          <!-- Populated by kpi.js -->
+        </div>
+      </section>
+
+      <!-- ── Charts Row 1: Monthly Trend + Category ─────────────── -->
+      <section id="charts-section" aria-labelledby="charts-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--violet)"></div>
+          <h2 class="section-title" id="charts-heading">Revenue Trends &amp; Category Breakdown</h2>
+        </div>
+
+        <div class="charts-grid-2">
+          <!-- Monthly Revenue Trend -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <div class="chart-title">Monthly Revenue Trend</div>
+                <div class="chart-sub">Revenue performance across 12 months of 2024</div>
+              </div>
+              <span class="chart-badge badge-indigo">Line</span>
+            </div>
+            <div class="chart-canvas-wrap" style="height:260px">
+              <canvas id="chart-monthly" aria-label="Monthly revenue trend line chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Sales by Category -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <div class="chart-title">Revenue by Category</div>
+                <div class="chart-sub">Total revenue contribution per product category</div>
+              </div>
+              <span class="chart-badge badge-violet">Bar</span>
+            </div>
+            <div class="chart-canvas-wrap" style="height:260px">
+              <canvas id="chart-category" aria-label="Revenue by category horizontal bar chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Charts Row 2: Top Products + Region + Radar ─────────── -->
+      <section aria-labelledby="charts2-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--cyan)"></div>
+          <h2 class="section-title" id="charts2-heading">Product &amp; Regional Analysis</h2>
+        </div>
+
+        <div class="charts-grid-3">
+          <!-- Top 10 Products -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <div class="chart-title">Top 10 Products</div>
+                <div class="chart-sub">Highest revenue-generating products</div>
+              </div>
+              <span class="chart-badge badge-violet">Bar</span>
+            </div>
+            <div class="chart-canvas-wrap" style="height:240px">
+              <canvas id="chart-products" aria-label="Top 10 products by revenue bar chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Sales by Region -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <div class="chart-title">Sales by Region</div>
+                <div class="chart-sub">Revenue share across 4 global regions</div>
+              </div>
+              <span class="chart-badge badge-cyan">Doughnut</span>
+            </div>
+            <div class="chart-canvas-wrap" style="height:240px">
+              <canvas id="chart-region" aria-label="Sales by region doughnut chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Category Performance Radar -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <div class="chart-title">Category Performance</div>
+                <div class="chart-sub">Radar: Revenue · Orders · Units (normalized)</div>
+              </div>
+              <span class="chart-badge badge-emerald">Radar</span>
+            </div>
+            <div class="chart-canvas-wrap" style="height:240px">
+              <canvas id="chart-radar" aria-label="Category performance radar chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Charts Row 3: Country Revenue (Full Width) ─────────── -->
+      <section aria-labelledby="charts3-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--emerald)"></div>
+          <h2 class="section-title" id="charts3-heading">Revenue by Country</h2>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <div class="chart-title">Revenue by Country</div>
+              <div class="chart-sub">Total sales revenue for each country in the dataset</div>
+            </div>
+            <span class="chart-badge badge-emerald">Bar</span>
+          </div>
+          <div class="chart-canvas-wrap" style="height:280px">
+            <canvas id="chart-country" aria-label="Revenue by country bar chart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Business Insights ──────────────────────────────────── -->
+      <section id="insights-section" aria-labelledby="insights-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--amber)"></div>
+          <h2 class="section-title" id="insights-heading">Business Insights</h2>
+        </div>
+        <div class="insights-panel">
+          <div class="insights-grid" id="insights-grid">
+            <!-- Populated by renderInsights() -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Data Table ─────────────────────────────────────────── -->
+      <section id="table-section" aria-labelledby="table-heading">
+        <div class="section-header">
+          <div class="section-dot" style="background:var(--rose)"></div>
+          <h2 class="section-title" id="table-heading">Transaction Data</h2>
+          <span class="section-count" id="table-count">Loading…</span>
+        </div>
+
+        <div class="table-card">
+          <div class="table-controls">
+            <input
+              type="search"
+              id="table-search"
+              class="table-search"
+              placeholder="🔍  Search by product, customer, category…"
+              aria-label="Search transactions"
+            />
+            <div class="topbar-badge" id="table-shown">Showing all records</div>
+          </div>
+
+          <div class="table-wrapper">
+            <table id="data-table" aria-label="Sales transaction data table">
+              <thead>
+                <tr>
+                  <th data-col="orderId"    title="Sort by Order ID">Order ID</th>
+                  <th data-col="orderDateRaw" title="Sort by Date">Date</th>
+                  <th data-col="customer"   title="Sort by Customer">Customer</th>
+                  <th data-col="product"    title="Sort by Product">Product</th>
+                  <th data-col="category"   title="Sort by Category">Category</th>
+                  <th data-col="region"     title="Sort by Region">Region</th>
+                  <th data-col="country"    title="Sort by Country">Country</th>
+                  <th data-col="quantity"   title="Sort by Quantity">Qty</th>
+                  <th data-col="unitPrice"  title="Sort by Unit Price">Unit Price</th>
+                  <th data-col="revenue"    title="Sort by Revenue">Revenue</th>
+                </tr>
+              </thead>
+              <tbody id="table-body">
+                <tr><td colspan="10" style="text-align:center;padding:32px;color:var(--text-muted)">Loading data…</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-pagination">
+            <span id="pagination-info">Page 1 of 1</span>
+            <div class="pagination-btns" id="pagination-btns"></div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /content-area -->
+  </main>
+
+</div><!-- /app-wrapper -->
+
+<!-- ════════════════════════════════════════════════════════
+     JAVASCRIPT MODULES
+════════════════════════════════════════════════════════ -->
+<script src="js/data.js"></script>
+<script src="js/kpi.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/filters.js"></script>
+
+<script>
+/* ── App Orchestrator ───────────────────────────────────────── */
+
+// Set topbar date
+(function() {
+  const d = new Date();
+  document.getElementById('topbar-date').textContent =
+    d.toLocaleDateString('en-US', { weekday:'short', year:'numeric', month:'short', day:'numeric' });
+})();
+
+// Listen for data ready event from data.js
+document.addEventListener('dataReady', function(e) {
+  const data = e.detail;
+
+  // Dismiss loading overlay
+  const overlay = document.getElementById('loading-overlay');
+  overlay.classList.add('fade-out');
+  setTimeout(() => overlay.remove(), 600);
+
+  // Initial render
+  buildFilters(data);
+  renderKPIs(data);
+  renderAllCharts(data);
+  renderTable(data);
+  renderInsights(data);
+  updateRecordCount(data.length);
+});
+
+/* ── Insights Renderer ─────────────────────────────────────── */
+function renderInsights(data) {
+  if (!data.length) return;
+
+  // Top category
+  const catRev = {};
+  data.forEach(r => { catRev[r.category] = (catRev[r.category] || 0) + r.revenue; });
+  const topCat = Object.entries(catRev).sort((a,b) => b[1]-a[1])[0];
+
+  // Top product
+  const prodRev = {};
+  data.forEach(r => { prodRev[r.product] = (prodRev[r.product] || 0) + r.revenue; });
+  const topProd = Object.entries(prodRev).sort((a,b) => b[1]-a[1])[0];
+
+  // Top region
+  const regRev = {};
+  data.forEach(r => { regRev[r.region] = (regRev[r.region] || 0) + r.revenue; });
+  const topReg = Object.entries(regRev).sort((a,b) => b[1]-a[1])[0];
+
+  // Top country
+  const cntRev = {};
+  data.forEach(r => { cntRev[r.country] = (cntRev[r.country] || 0) + r.revenue; });
+  const topCnt = Object.entries(cntRev).sort((a,b) => b[1]-a[1])[0];
+
+  // Best month
+  const monRev = Array(12).fill(0);
+  data.forEach(r => { monRev[r.month] += r.revenue; });
+  const bestMonthIdx = monRev.indexOf(Math.max(...monRev));
+  const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  // Avg unit price
+  const avgPrice = data.reduce((s,r)=>s+r.unitPrice,0) / data.length;
+
+  const totalRev = data.reduce((s,r)=>s+r.revenue,0);
+  const topCatPct = ((topCat[1]/totalRev)*100).toFixed(1);
+  const topRegPct = ((topReg[1]/totalRev)*100).toFixed(1);
+
+  const items = [
+    { icon:'🏆', label:'Top Category',      value: topCat[0],         sub: `$${topCat[1].toLocaleString('en',{maximumFractionDigits:0})} · ${topCatPct}% of revenue`, color:'text-amber' },
+    { icon:'🥇', label:'Best-Selling Product', value: topProd[0],      sub: `$${topProd[1].toLocaleString('en',{maximumFractionDigits:0})} total revenue`, color:'text-indigo' },
+    { icon:'🌍', label:'Dominant Region',    value: topReg[0],         sub: `${topRegPct}% of total revenue`, color:'text-cyan' },
+    { icon:'📍', label:'Top Country',        value: topCnt[0],         sub: `$${topCnt[1].toLocaleString('en',{maximumFractionDigits:0})} in sales`, color:'text-emerald' },
+    { icon:'📅', label:'Peak Sales Month',   value: months[bestMonthIdx], sub: `$${monRev[bestMonthIdx].toLocaleString('en',{maximumFractionDigits:0})} revenue`, color:'text-violet' },
+    { icon:'💵', label:'Avg Unit Price',     value: '$'+avgPrice.toFixed(2), sub: `Across ${data.length} orders`, color:'text-rose' },
+  ];
+
+  const grid = document.getElementById('insights-grid');
+  if (!grid) return;
+  grid.innerHTML = items.map(it => `
+    <div class="insight-card">
+      <div class="insight-label">${it.icon} ${it.label}</div>
+      <div class="insight-value ${it.color}">${it.value}</div>
+      <div class="insight-sub">${it.sub}</div>
+    </div>
+  `).join('');
+}
+
+/* ── Data Table Renderer ───────────────────────────────────── */
+let tableData    = [];
+let tablePage    = 1;
+const PAGE_SIZE  = 20;
+let tableSearch  = '';
+let sortCol      = 'orderDateRaw';
+let sortDir      = 'asc';
+
+function renderTable(data) {
+  tableData  = data;
+  tablePage  = 1;
+  tableSearch= '';
+  const searchEl = document.getElementById('table-search');
+  if (searchEl) searchEl.value = '';
+  drawTable();
+}
+
+function getFilteredTableData() {
+  let d = [...tableData];
+  if (tableSearch) {
+    const q = tableSearch.toLowerCase();
+    d = d.filter(r =>
+      r.product.toLowerCase().includes(q)  ||
+      r.customer.toLowerCase().includes(q) ||
+      r.category.toLowerCase().includes(q) ||
+      r.region.toLowerCase().includes(q)   ||
+      r.country.toLowerCase().includes(q)  ||
+      r.orderId.toLowerCase().includes(q)
+    );
+  }
+  d.sort((a, b) => {
+    let av = a[sortCol], bv = b[sortCol];
+    if (typeof av === 'string') av = av.toLowerCase();
+    if (typeof bv === 'string') bv = bv.toLowerCase();
+    if (av < bv) return sortDir === 'asc' ? -1 :  1;
+    if (av > bv) return sortDir === 'asc' ?  1 : -1;
+    return 0;
+  });
+  return d;
+}
+
+function drawTable() {
+  const filtered = getFilteredTableData();
+  const total    = filtered.length;
+  const pages    = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  tablePage      = Math.min(tablePage, pages);
+  const slice    = filtered.slice((tablePage-1)*PAGE_SIZE, tablePage*PAGE_SIZE);
+
+  // Update counts
+  const tableCount = document.getElementById('table-count');
+  if (tableCount) tableCount.textContent = total.toLocaleString() + ' records';
+  const tableShown = document.getElementById('table-shown');
+  if (tableShown) tableShown.textContent = `Showing ${slice.length} of ${total.toLocaleString()}`;
+
+  // Render rows
+  const tbody = document.getElementById('table-body');
+  if (!tbody) return;
+
+  if (!slice.length) {
+    tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;padding:28px;color:var(--text-muted)">No results found</td></tr>`;
+  } else {
+    tbody.innerHTML = slice.map(r => `
+      <tr>
+        <td class="td-orderId">${r.orderId}</td>
+        <td>${r.orderDateRaw}</td>
+        <td>${r.customer}</td>
+        <td class="td-product">${r.product}</td>
+        <td><span class="category-badge cat-${r.category.replace(/ & /g,'-').replace(/ /g,'-')}">${r.category}</span></td>
+        <td>${r.region}</td>
+        <td>${r.country}</td>
+        <td style="text-align:center">${r.quantity}</td>
+        <td style="text-align:right">$${r.unitPrice.toFixed(2)}</td>
+        <td class="td-revenue" style="text-align:right">$${r.revenue.toFixed(2)}</td>
+      </tr>
+    `).join('');
+  }
+
+  // Pagination
+  const info = document.getElementById('pagination-info');
+  if (info) info.textContent = `Page ${tablePage} of ${pages}  (${total.toLocaleString()} records)`;
+
+  const btns = document.getElementById('pagination-btns');
+  if (!btns) return;
+  let btnHtml = `<button class="page-btn" id="pg-prev" ${tablePage===1?'disabled':''} aria-label="Previous page">‹ Prev</button>`;
+
+  // Show max 7 page buttons
+  const start = Math.max(1, tablePage-3);
+  const end   = Math.min(pages, start+6);
+  for (let p = start; p <= end; p++) {
+    btnHtml += `<button class="page-btn ${p===tablePage?'active':''}" data-page="${p}" aria-label="Page ${p}">${p}</button>`;
+  }
+  btnHtml += `<button class="page-btn" id="pg-next" ${tablePage===pages?'disabled':''} aria-label="Next page">Next ›</button>`;
+  btns.innerHTML = btnHtml;
+
+  // Attach pagination handlers
+  btns.querySelectorAll('[data-page]').forEach(btn => {
+    btn.addEventListener('click', () => { tablePage = parseInt(btn.dataset.page); drawTable(); });
+  });
+  document.getElementById('pg-prev')?.addEventListener('click', () => { if (tablePage > 1) { tablePage--; drawTable(); } });
+  document.getElementById('pg-next')?.addEventListener('click', () => { if (tablePage < pages) { tablePage++; drawTable(); } });
+}
+
+// Table search
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('table-search')?.addEventListener('input', e => {
+    tableSearch = e.target.value;
+    tablePage   = 1;
+    drawTable();
+  });
+
+  // Sortable columns
+  document.getElementById('data-table')?.querySelectorAll('thead th').forEach(th => {
+    th.addEventListener('click', () => {
+      const col = th.dataset.col;
+      if (sortCol === col) {
+        sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+      } else {
+        sortCol = col;
+        sortDir = 'asc';
+      }
+      tablePage = 1;
+      drawTable();
+    });
+  });
+
+  // Nav highlight on scroll
+  const sections = ['kpi-section','charts-section','insights-section','table-section'];
+  const navMap   = { 'kpi-section':'nav-overview','charts-section':'nav-charts','insights-section':'nav-insights','table-section':'nav-data' };
+  window.addEventListener('scroll', () => {
+    sections.forEach(id => {
+      const el  = document.getElementById(id);
+      const nav = document.getElementById(navMap[id]);
+      if (!el || !nav) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= 120 && rect.bottom > 0) {
+        document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+        nav.classList.add('active');
+      }
+    });
+  }, { passive: true });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,501 @@
+Order ID,Order Date,Customer Name,Product,Category,Quantity,Unit Price,Revenue,Region,Country
+ORD-0001,2024-01-03,Alice Johnson,iPhone 15 Pro,Electronics,1,999.99,999.99,North America,USA
+ORD-0002,2024-01-04,Bob Smith,Running Shoes,Sports,2,89.99,179.98,North America,Canada
+ORD-0003,2024-01-05,Carol Davis,The Great Gatsby,Books,3,14.99,44.97,Europe,UK
+ORD-0004,2024-01-06,David Lee,Winter Jacket,Clothing,1,149.99,149.99,Europe,Germany
+ORD-0005,2024-01-07,Emma Wilson,Garden Hose,Home & Garden,2,34.99,69.98,Asia-Pacific,Australia
+ORD-0006,2024-01-08,Frank Brown,Samsung Galaxy S24,Electronics,1,899.99,899.99,North America,USA
+ORD-0007,2024-01-09,Grace Chen,Yoga Mat,Sports,1,49.99,49.99,Asia-Pacific,Japan
+ORD-0008,2024-01-10,Henry Taylor,Linen Shirt,Clothing,3,59.99,179.97,Europe,France
+ORD-0009,2024-01-11,Isabella Martinez,Atomic Habits,Books,2,18.99,37.98,Latin America,Brazil
+ORD-0010,2024-01-12,Jack Anderson,Laptop Stand,Electronics,2,79.99,159.98,North America,USA
+ORD-0011,2024-01-14,Karen Thomas,Plant Pot Set,Home & Garden,4,24.99,99.96,Europe,UK
+ORD-0012,2024-01-15,Liam Jackson,Tennis Racket,Sports,1,129.99,129.99,Europe,Germany
+ORD-0013,2024-01-16,Mia White,Denim Jeans,Clothing,2,79.99,159.98,North America,USA
+ORD-0014,2024-01-17,Noah Harris,Sony WH-1000XM5,Electronics,1,349.99,349.99,Asia-Pacific,Australia
+ORD-0015,2024-01-18,Olivia Martin,1984,Books,1,12.99,12.99,Latin America,Mexico
+ORD-0016,2024-01-19,Peter Thompson,BBQ Grill Set,Home & Garden,1,199.99,199.99,North America,Canada
+ORD-0017,2024-01-21,Quinn Garcia,Swim Goggles,Sports,2,29.99,59.98,Asia-Pacific,Japan
+ORD-0018,2024-01-22,Rachel Martinez,Silk Blouse,Clothing,1,89.99,89.99,Europe,France
+ORD-0019,2024-01-23,Samuel Robinson,iPad Air,Electronics,1,749.99,749.99,North America,USA
+ORD-0020,2024-01-24,Tina Clark,To Kill a Mockingbird,Books,4,13.99,55.96,Europe,UK
+ORD-0021,2024-01-25,Uma Patel,Flower Seeds Pack,Home & Garden,5,9.99,49.95,Asia-Pacific,India
+ORD-0022,2024-01-26,Victor Lewis,Basketball,Sports,1,39.99,39.99,North America,USA
+ORD-0023,2024-01-27,Wendy Scott,Trench Coat,Clothing,1,179.99,179.99,Europe,Germany
+ORD-0024,2024-01-28,Xander Young,Apple Watch Series 9,Electronics,1,499.99,499.99,North America,Canada
+ORD-0025,2024-01-30,Yara Adams,Sapiens,Books,2,22.99,45.98,Latin America,Brazil
+ORD-0026,2024-02-01,Zoe Baker,Lawn Mower,Home & Garden,1,299.99,299.99,North America,USA
+ORD-0027,2024-02-02,Aaron Hill,Cycling Gloves,Sports,3,24.99,74.97,Europe,UK
+ORD-0028,2024-02-03,Bella Nelson,Cashmere Sweater,Clothing,1,129.99,129.99,Asia-Pacific,Australia
+ORD-0029,2024-02-05,Carlos Carter,Dell XPS 15,Electronics,1,1299.99,1299.99,Latin America,Mexico
+ORD-0030,2024-02-06,Diana Mitchell,The Alchemist,Books,3,15.99,47.97,Europe,France
+ORD-0031,2024-02-07,Ethan Perez,Watering Can,Home & Garden,2,19.99,39.98,North America,USA
+ORD-0032,2024-02-08,Fiona Roberts,Soccer Ball,Sports,2,34.99,69.98,Latin America,Brazil
+ORD-0033,2024-02-09,George Turner,Floral Dress,Clothing,1,69.99,69.99,Europe,UK
+ORD-0034,2024-02-11,Hannah Phillips,Bose QuietComfort,Electronics,1,279.99,279.99,North America,Canada
+ORD-0035,2024-02-12,Ian Campbell,Thinking Fast and Slow,Books,1,19.99,19.99,Asia-Pacific,Japan
+ORD-0036,2024-02-13,Julia Parker,Pruning Shears,Home & Garden,3,17.99,53.97,Europe,Germany
+ORD-0037,2024-02-14,Kevin Evans,Boxing Gloves,Sports,1,59.99,59.99,North America,USA
+ORD-0038,2024-02-15,Laura Edwards,Leather Jacket,Clothing,1,249.99,249.99,Europe,France
+ORD-0039,2024-02-16,Marcus Collins,Google Pixel 8,Electronics,1,799.99,799.99,Asia-Pacific,Australia
+ORD-0040,2024-02-18,Natalie Stewart,Pride and Prejudice,Books,2,11.99,23.98,Latin America,Mexico
+ORD-0041,2024-02-19,Oscar Sanchez,Outdoor Chair Set,Home & Garden,2,89.99,179.98,North America,USA
+ORD-0042,2024-02-20,Paula Morris,Hiking Boots,Sports,1,119.99,119.99,Europe,UK
+ORD-0043,2024-02-21,Quentin Rogers,Polo Shirt,Clothing,3,45.99,137.97,Asia-Pacific,India
+ORD-0044,2024-02-22,Rebecca Reed,Samsung 4K TV,Electronics,1,649.99,649.99,North America,Canada
+ORD-0045,2024-02-23,Steve Cook,The Hobbit,Books,2,14.99,29.98,Europe,Germany
+ORD-0046,2024-02-25,Tara Morgan,Herb Garden Kit,Home & Garden,1,44.99,44.99,Asia-Pacific,Japan
+ORD-0047,2024-02-26,Ulysses Bell,Golf Club Set,Sports,1,399.99,399.99,North America,USA
+ORD-0048,2024-02-27,Vera Murphy,Chiffon Top,Clothing,2,39.99,79.98,Europe,France
+ORD-0049,2024-02-28,Walter Bailey,Logitech MX Keys,Electronics,1,119.99,119.99,Latin America,Brazil
+ORD-0050,2024-02-29,Xena Rivera,Harry Potter Box Set,Books,1,79.99,79.99,Asia-Pacific,Australia
+ORD-0051,2024-03-01,Yasmine Cooper,Compost Bin,Home & Garden,1,59.99,59.99,Europe,UK
+ORD-0052,2024-03-02,Zach Richardson,Yoga Block Set,Sports,2,19.99,39.98,North America,USA
+ORD-0053,2024-03-04,Aiden Cox,Bomber Jacket,Clothing,1,139.99,139.99,Asia-Pacific,Japan
+ORD-0054,2024-03-05,Brooke Howard,iPad Pro,Electronics,1,1099.99,1099.99,North America,Canada
+ORD-0055,2024-03-06,Cameron Ward,Rich Dad Poor Dad,Books,3,16.99,50.97,Latin America,Mexico
+ORD-0056,2024-03-07,Daisy Torres,Solar Garden Lights,Home & Garden,5,12.99,64.95,Europe,Germany
+ORD-0057,2024-03-08,Eli Peterson,Skateboard,Sports,1,89.99,89.99,North America,USA
+ORD-0058,2024-03-10,Faith Gray,Blazer,Clothing,1,99.99,99.99,Europe,France
+ORD-0059,2024-03-11,Gabriel Ramirez,Canon EOS R6,Electronics,1,2499.99,2499.99,Asia-Pacific,Australia
+ORD-0060,2024-03-12,Hazel James,The Psychology of Money,Books,2,21.99,43.98,Latin America,Brazil
+ORD-0061,2024-03-13,Ivan Watson,Bird Feeder,Home & Garden,3,22.99,68.97,Asia-Pacific,India
+ORD-0062,2024-03-14,Jade Brooks,Pilates Ring,Sports,1,29.99,29.99,Europe,UK
+ORD-0063,2024-03-15,Kai Kelly,Slim Fit Chinos,Clothing,2,64.99,129.98,North America,Canada
+ORD-0064,2024-03-17,Luna Sanders,Sony A7 IV,Electronics,1,2799.99,2799.99,North America,USA
+ORD-0065,2024-03-18,Mason Price,The Lean Startup,Books,1,24.99,24.99,Europe,Germany
+ORD-0066,2024-03-19,Nora Bennett,Raised Garden Bed,Home & Garden,1,79.99,79.99,Asia-Pacific,Japan
+ORD-0067,2024-03-20,Oscar Wood,Resistance Bands Set,Sports,3,21.99,65.97,Latin America,Mexico
+ORD-0068,2024-03-21,Paige Barnes,Maxi Dress,Clothing,1,79.99,79.99,Europe,France
+ORD-0069,2024-03-22,Quinn Ross,MacBook Air M3,Electronics,1,1299.99,1299.99,North America,USA
+ORD-0070,2024-03-24,Riley Henderson,Dune,Books,2,17.99,35.98,Asia-Pacific,Australia
+ORD-0071,2024-03-25,Sophie Coleman,Patio Umbrella,Home & Garden,1,69.99,69.99,North America,Canada
+ORD-0072,2024-03-26,Tyler Jenkins,Jump Rope,Sports,4,14.99,59.96,Europe,UK
+ORD-0073,2024-03-27,Ursula Perry,Cargo Pants,Clothing,2,59.99,119.98,Asia-Pacific,India
+ORD-0074,2024-03-28,Vincent Powell,Kindle Paperwhite,Electronics,1,139.99,139.99,Latin America,Brazil
+ORD-0075,2024-03-29,Willow Long,Zero to One,Books,1,22.99,22.99,Europe,Germany
+ORD-0076,2024-04-01,Xavier Patterson,Garden Sprinkler,Home & Garden,2,29.99,59.98,North America,USA
+ORD-0077,2024-04-02,Yolanda Hughes,Badminton Set,Sports,1,54.99,54.99,Asia-Pacific,Japan
+ORD-0078,2024-04-03,Zachary Flores,Windbreaker,Clothing,1,84.99,84.99,Europe,France
+ORD-0079,2024-04-04,Abby Washington,Razer Blade 15,Electronics,1,2499.99,2499.99,North America,USA
+ORD-0080,2024-04-05,Brandon Butler,The Midnight Library,Books,3,16.99,50.97,Latin America,Mexico
+ORD-0081,2024-04-07,Chelsea Simmons,Plant Shelf,Home & Garden,1,49.99,49.99,Europe,UK
+ORD-0082,2024-04-08,Derek Foster,Volleyball,Sports,2,27.99,55.98,Latin America,Brazil
+ORD-0083,2024-04-09,Elena Gonzales,Wrap Dress,Clothing,1,89.99,89.99,Asia-Pacific,Australia
+ORD-0084,2024-04-10,Felix Bryant,DJI Mini 4 Pro,Electronics,1,759.99,759.99,North America,Canada
+ORD-0085,2024-04-11,Gina Alexander,Educated,Books,2,19.99,39.98,Europe,Germany
+ORD-0086,2024-04-12,Hector Russell,Hammock,Home & Garden,1,89.99,89.99,Asia-Pacific,Japan
+ORD-0087,2024-04-13,Iris Griffin,Foam Roller,Sports,1,35.99,35.99,North America,USA
+ORD-0088,2024-04-14,Jake Diaz,Graphic Tee,Clothing,4,24.99,99.96,Europe,UK
+ORD-0089,2024-04-15,Kelly Hayes,Asus ROG Zephyrus,Electronics,1,1799.99,1799.99,Asia-Pacific,India
+ORD-0090,2024-04-16,Leon Myers,Never Never,Books,1,14.99,14.99,Latin America,Mexico
+ORD-0091,2024-04-17,Mabel Ford,Outdoor Rug,Home & Garden,1,64.99,64.99,North America,USA
+ORD-0092,2024-04-18,Nathan Hamilton,Frisbee,Sports,3,12.99,38.97,Europe,France
+ORD-0093,2024-04-19,Olivia Graham,Evening Gown,Clothing,1,199.99,199.99,Asia-Pacific,Australia
+ORD-0094,2024-04-20,Paul Sullivan,Surface Pro 9,Electronics,1,1299.99,1299.99,North America,Canada
+ORD-0095,2024-04-21,Queenie West,Becoming,Books,2,17.99,35.98,Europe,UK
+ORD-0096,2024-04-22,Richard Jordan,Terracotta Pots,Home & Garden,6,8.99,53.94,Asia-Pacific,Japan
+ORD-0097,2024-04-23,Sandra Owen,Climbing Harness,Sports,1,79.99,79.99,Latin America,Brazil
+ORD-0098,2024-04-24,Theodore Fisher,Striped Hoodie,Clothing,2,49.99,99.98,Europe,Germany
+ORD-0099,2024-04-25,Uma George,Huawei MatePad,Electronics,1,499.99,499.99,Asia-Pacific,India
+ORD-0100,2024-04-26,Violet Rice,Shoe Dog,Books,1,18.99,18.99,North America,USA
+ORD-0101,2024-04-28,William Burns,Garden Kneeler,Home & Garden,2,27.99,55.98,Europe,France
+ORD-0102,2024-04-29,Xenia Spencer,Table Tennis Set,Sports,1,44.99,44.99,North America,Canada
+ORD-0103,2024-04-30,Yale Stone,Leggings,Clothing,3,34.99,104.97,Asia-Pacific,Australia
+ORD-0104,2024-05-01,Zara Hawkins,Pixel Watch 2,Electronics,1,299.99,299.99,Latin America,Mexico
+ORD-0105,2024-05-02,Aaron Freeman,The Body,Books,2,21.99,43.98,Europe,UK
+ORD-0106,2024-05-03,Bethany Hunt,Potting Mix,Home & Garden,4,14.99,59.96,North America,USA
+ORD-0107,2024-05-04,Craig Knight,Archery Set,Sports,1,149.99,149.99,Asia-Pacific,Japan
+ORD-0108,2024-05-05,Donna Webb,Formal Blazer,Clothing,1,159.99,159.99,Europe,Germany
+ORD-0109,2024-05-06,Edward Stevens,Lenovo ThinkPad,Electronics,1,1099.99,1099.99,North America,USA
+ORD-0110,2024-05-07,Frida Olson,A Little Life,Books,1,24.99,24.99,Latin America,Brazil
+ORD-0111,2024-05-08,Garrett Harvey,Outdoor Lantern,Home & Garden,3,19.99,59.97,Asia-Pacific,Australia
+ORD-0112,2024-05-09,Holly Manning,Rock Climbing Shoes,Sports,1,99.99,99.99,Europe,France
+ORD-0113,2024-05-10,Isaiah Cunningham,Varsity Jacket,Clothing,1,119.99,119.99,North America,Canada
+ORD-0114,2024-05-11,Jade Arnold,OnePlus 12,Electronics,1,799.99,799.99,Asia-Pacific,India
+ORD-0115,2024-05-12,Kira Marshall,The Corrections,Books,2,15.99,31.98,Europe,UK
+ORD-0116,2024-05-13,Lyle Bradley,Wheelbarrow,Home & Garden,1,119.99,119.99,North America,USA
+ORD-0117,2024-05-14,Megan Lawrence,Dumbbells Set,Sports,1,89.99,89.99,Europe,Germany
+ORD-0118,2024-05-15,Nate Watkins,Jogger Pants,Clothing,2,44.99,89.98,Asia-Pacific,Japan
+ORD-0119,2024-05-16,Orla Ross,GoPro Hero 12,Electronics,1,399.99,399.99,Latin America,Mexico
+ORD-0120,2024-05-17,Priya Shah,Where the Crawdads Sing,Books,3,16.99,50.97,Asia-Pacific,India
+ORD-0121,2024-05-18,Quinton Cooper,Folding Table,Home & Garden,1,79.99,79.99,North America,USA
+ORD-0122,2024-05-19,Raquel Torres,Surf Board,Sports,1,549.99,549.99,Asia-Pacific,Australia
+ORD-0123,2024-05-20,Seth Morgan,Crop Top,Clothing,3,24.99,74.97,Europe,UK
+ORD-0124,2024-05-21,Tanya Ford,Realme Pad X,Electronics,1,349.99,349.99,Europe,France
+ORD-0125,2024-05-22,Ulric Campbell,Normal People,Books,2,14.99,29.98,Latin America,Brazil
+ORD-0126,2024-05-23,Vera Walsh,Topiary Shears,Home & Garden,1,39.99,39.99,North America,Canada
+ORD-0127,2024-05-24,Wade Price,Cricket Bat,Sports,1,99.99,99.99,Asia-Pacific,India
+ORD-0128,2024-05-25,Ximena Kim,Sundress,Clothing,2,54.99,109.98,Europe,Germany
+ORD-0129,2024-05-26,Yusuf Diaz,Samsung Galaxy Tab S9,Electronics,1,699.99,699.99,North America,USA
+ORD-0130,2024-05-27,Zoe Andrews,The Silent Patient,Books,1,19.99,19.99,Asia-Pacific,Japan
+ORD-0131,2024-05-28,Aaliyah Dixon,Terrace Planter,Home & Garden,2,34.99,69.98,Europe,France
+ORD-0132,2024-05-29,Benjamin Cruz,Ski Poles,Sports,1,79.99,79.99,Europe,UK
+ORD-0133,2024-05-30,Cassandra Wells,Woolen Scarf,Clothing,4,29.99,119.96,Latin America,Mexico
+ORD-0134,2024-05-31,Damon Walsh,Razer DeathAdder,Electronics,1,69.99,69.99,North America,USA
+ORD-0135,2024-06-01,Elise Burke,Eleanor Oliphant,Books,2,16.99,33.98,Asia-Pacific,Australia
+ORD-0136,2024-06-02,Fabian Owens,Garden Trowel Set,Home & Garden,2,15.99,31.98,Europe,Germany
+ORD-0137,2024-06-03,Gemma Murray,Kayak Paddle,Sports,1,129.99,129.99,North America,Canada
+ORD-0138,2024-06-04,Hugo Berry,Shorts,Clothing,3,29.99,89.97,Asia-Pacific,India
+ORD-0139,2024-06-05,Ida Crawford,Nintendo Switch OLED,Electronics,1,349.99,349.99,Latin America,Brazil
+ORD-0140,2024-06-06,Jason Wells,The Art of War,Books,4,9.99,39.96,Europe,UK
+ORD-0141,2024-06-07,Kendra Henry,Deck Chair,Home & Garden,2,54.99,109.98,North America,USA
+ORD-0142,2024-06-08,Logan Rice,Snorkel Set,Sports,1,49.99,49.99,Asia-Pacific,Japan
+ORD-0143,2024-06-09,Melody Patterson,Midi Skirt,Clothing,2,49.99,99.98,Europe,France
+ORD-0144,2024-06-10,Noah Simmons,LG OLED TV,Electronics,1,1299.99,1299.99,North America,Canada
+ORD-0145,2024-06-11,Opal Jenkins,The Vanishing Half,Books,1,18.99,18.99,Latin America,Mexico
+ORD-0146,2024-06-12,Percy Nguyen,Soil Moisture Meter,Home & Garden,3,12.99,38.97,Asia-Pacific,India
+ORD-0147,2024-06-13,Quintessa Ward,Crossbow,Sports,1,199.99,199.99,North America,USA
+ORD-0148,2024-06-14,Roxanne Baker,Flare Jeans,Clothing,2,69.99,139.98,Europe,UK
+ORD-0149,2024-06-15,Sebastien Ross,Nikon Z50,Electronics,1,859.99,859.99,Asia-Pacific,Australia
+ORD-0150,2024-06-16,Tamara Cook,The Giver of Stars,Books,3,15.99,47.97,Europe,Germany
+ORD-0151,2024-06-17,Ulani Edwards,Planters Box,Home & Garden,1,59.99,59.99,North America,USA
+ORD-0152,2024-06-18,Vincent Fox,Dumbbell Rack,Sports,1,149.99,149.99,Latin America,Brazil
+ORD-0153,2024-06-19,Wanda Long,Cardigan,Clothing,2,64.99,129.98,Asia-Pacific,Japan
+ORD-0154,2024-06-20,Xavier Ramos,Ryzen 7 Desktop,Electronics,1,999.99,999.99,Europe,France
+ORD-0155,2024-06-21,Yolanda Brooks,The Four Winds,Books,2,22.99,45.98,North America,Canada
+ORD-0156,2024-06-22,Zeke Barnes,Pergola Kit,Home & Garden,1,499.99,499.99,Asia-Pacific,India
+ORD-0157,2024-06-23,Amara Rivera,Inline Skates,Sports,1,119.99,119.99,Europe,UK
+ORD-0158,2024-06-24,Boris Hall,Polo Dress,Clothing,1,74.99,74.99,Europe,Germany
+ORD-0159,2024-06-25,Carmen Young,iPhone 15,Electronics,1,799.99,799.99,Latin America,Mexico
+ORD-0160,2024-06-26,Dominic Allen,Colleen Hoover Box Set,Books,1,89.99,89.99,North America,USA
+ORD-0161,2024-06-27,Emilia Scott,Fire Pit,Home & Garden,1,179.99,179.99,Asia-Pacific,Australia
+ORD-0162,2024-06-28,Franklin Turner,Tennis Balls Pack,Sports,5,7.99,39.95,Europe,France
+ORD-0163,2024-06-29,Gloria Perez,Lightweight Hoodie,Clothing,3,44.99,134.97,North America,Canada
+ORD-0164,2024-06-30,Harrison Mitchell,Sony Xperia 1 V,Electronics,1,1299.99,1299.99,Asia-Pacific,Japan
+ORD-0165,2024-07-01,Ingrid Watson,Big Magic,Books,2,16.99,33.98,Latin America,Brazil
+ORD-0166,2024-07-02,James Porter,Sprinkler System,Home & Garden,1,249.99,249.99,Europe,UK
+ORD-0167,2024-07-03,Kelsey Morgan,Water Polo Ball,Sports,2,22.99,45.98,North America,USA
+ORD-0168,2024-07-04,Leonard Baker,Summer Dress,Clothing,2,64.99,129.98,Asia-Pacific,India
+ORD-0169,2024-07-05,Maeve Collins,Ring Doorbell Pro,Electronics,1,249.99,249.99,Europe,Germany
+ORD-0170,2024-07-06,Nathan Ross,The Thursday Murder Club,Books,1,19.99,19.99,North America,Canada
+ORD-0171,2024-07-07,Ophelia King,Raised Bed Planter,Home & Garden,2,44.99,89.98,Asia-Pacific,Australia
+ORD-0172,2024-07-08,Patrick Lewis,Rowing Machine,Sports,1,599.99,599.99,Europe,France
+ORD-0173,2024-07-09,Queeneth Thomas,Boilersuit,Clothing,1,89.99,89.99,Latin America,Mexico
+ORD-0174,2024-07-10,Robert Hill,Arlo Security Camera,Electronics,2,149.99,299.98,North America,USA
+ORD-0175,2024-07-11,Sabrina Anderson,It Ends with Us,Books,3,17.99,53.97,Europe,UK
+ORD-0176,2024-07-12,Timothy Clark,Bonsai Starter Kit,Home & Garden,1,39.99,39.99,Asia-Pacific,Japan
+ORD-0177,2024-07-13,Una Powell,Trekking Poles,Sports,1,64.99,64.99,Latin America,Brazil
+ORD-0178,2024-07-14,Vincent Webb,Bomber Hoodie,Clothing,2,54.99,109.98,Europe,Germany
+ORD-0179,2024-07-15,Wilma Carter,Garmin Forerunner,Electronics,1,299.99,299.99,North America,Canada
+ORD-0180,2024-07-16,Xiomara Reed,Ikigai,Books,4,13.99,55.96,Asia-Pacific,India
+ORD-0181,2024-07-17,Yannick Peterson,Reclining Lounger,Home & Garden,1,129.99,129.99,North America,USA
+ORD-0182,2024-07-18,Zoey Morris,Speedboat Paddle,Sports,1,44.99,44.99,Europe,UK
+ORD-0183,2024-07-19,Adam Sanders,Checked Shirt,Clothing,2,39.99,79.98,Asia-Pacific,Australia
+ORD-0184,2024-07-20,Bianca Cooper,Sony ZV-E10,Electronics,1,699.99,699.99,Latin America,Mexico
+ORD-0185,2024-07-21,Christian Hughes,The 48 Laws of Power,Books,1,22.99,22.99,Europe,France
+ORD-0186,2024-07-22,Destiny Flores,Pond Pump,Home & Garden,1,54.99,54.99,North America,USA
+ORD-0187,2024-07-23,Edward Nguyen,Badminton Racket,Sports,2,34.99,69.98,Asia-Pacific,Japan
+ORD-0188,2024-07-24,Florence Barnes,Slip-on Loafers,Clothing,1,59.99,59.99,Europe,Germany
+ORD-0189,2024-07-25,Gavin Reed,HP Spectre x360,Electronics,1,1399.99,1399.99,North America,Canada
+ORD-0190,2024-07-26,Helena Gray,Verity,Books,2,18.99,37.98,Latin America,Brazil
+ORD-0191,2024-07-27,Ignacio Brooks,Solar Panel Kit,Home & Garden,1,349.99,349.99,Asia-Pacific,India
+ORD-0192,2024-07-28,Jasmine Butler,Volleyball Net,Sports,1,39.99,39.99,Europe,UK
+ORD-0193,2024-07-29,Kwame Foster,Oxford Shirt,Clothing,3,49.99,149.97,North America,USA
+ORD-0194,2024-07-30,Lydia Cooper,FitBit Charge 6,Electronics,1,159.99,159.99,Asia-Pacific,Australia
+ORD-0195,2024-07-31,Marcus Perry,A Man Called Ove,Books,2,15.99,31.98,Europe,Germany
+ORD-0196,2024-08-01,Naomi Alexander,Potted Succulent Set,Home & Garden,5,11.99,59.95,North America,Canada
+ORD-0197,2024-08-02,Orlando Brown,Weight Bench,Sports,1,299.99,299.99,Latin America,Mexico
+ORD-0198,2024-08-03,Penelope Edwards,Sundress,Clothing,2,54.99,109.98,Asia-Pacific,Japan
+ORD-0199,2024-08-04,Quentin Price,PlayStation 5,Electronics,1,499.99,499.99,North America,USA
+ORD-0200,2024-08-05,Rhea Watson,The Alchemist,Books,3,15.99,47.97,Europe,UK
+ORD-0201,2024-08-06,Samuel Turner,Fence Panel,Home & Garden,4,34.99,139.96,Europe,France
+ORD-0202,2024-08-07,Tiffany James,Kettlebell,Sports,2,44.99,89.98,Asia-Pacific,India
+ORD-0203,2024-08-08,Uriah Long,Mini Dress,Clothing,1,64.99,64.99,Latin America,Brazil
+ORD-0204,2024-08-09,Valentina Reed,Xbox Series X,Electronics,1,499.99,499.99,North America,Canada
+ORD-0205,2024-08-10,Warren Grant,The House in the Cerulean Sea,Books,1,18.99,18.99,Asia-Pacific,Australia
+ORD-0206,2024-08-11,Xiulan Parker,Bird Bath,Home & Garden,1,49.99,49.99,Europe,Germany
+ORD-0207,2024-08-12,Yasmin Hall,Rock Climbing Holds,Sports,2,74.99,149.98,North America,USA
+ORD-0208,2024-08-13,Zacharias Bell,Biker Shorts,Clothing,4,29.99,119.96,Asia-Pacific,Japan
+ORD-0209,2024-08-14,Abena Carter,Steam Deck,Electronics,1,649.99,649.99,Europe,UK
+ORD-0210,2024-08-15,Bernard Mitchell,The Five People You Meet in Heaven,Books,2,14.99,29.98,Latin America,Mexico
+ORD-0211,2024-08-16,Christine Evans,Compost Turner,Home & Garden,1,34.99,34.99,North America,USA
+ORD-0212,2024-08-17,Daryl Robinson,Dartboard Set,Sports,1,59.99,59.99,Europe,France
+ORD-0213,2024-08-18,Esmeralda Lewis,Wide-Leg Pants,Clothing,2,54.99,109.98,Asia-Pacific,India
+ORD-0214,2024-08-19,Finn Stevens,Corsair K100 Keyboard,Electronics,1,229.99,229.99,North America,Canada
+ORD-0215,2024-08-20,Gwendolyn Shaw,Piranesi,Books,3,15.99,47.97,Europe,UK
+ORD-0216,2024-08-21,Hakeem James,Bamboo Planter,Home & Garden,2,27.99,55.98,Asia-Pacific,Australia
+ORD-0217,2024-08-22,Irene Nguyen,Squash Racket,Sports,1,89.99,89.99,Latin America,Brazil
+ORD-0218,2024-08-23,Jaden Ross,Satin Blouse,Clothing,1,44.99,44.99,Europe,Germany
+ORD-0219,2024-08-24,Kiana Turner,Apple TV 4K,Electronics,1,129.99,129.99,North America,USA
+ORD-0220,2024-08-25,Luther Pierce,In the Woods,Books,2,16.99,33.98,Asia-Pacific,Japan
+ORD-0221,2024-08-26,Madeleine Cox,Leaf Blower,Home & Garden,1,89.99,89.99,Europe,France
+ORD-0222,2024-08-27,Nero Hamilton,Archery Target,Sports,1,59.99,59.99,North America,Canada
+ORD-0223,2024-08-28,Odessa Wells,Crew Neck Tee,Clothing,5,19.99,99.95,Asia-Pacific,India
+ORD-0224,2024-08-29,Peregrine Young,Sonos Era 300,Electronics,1,449.99,449.99,Latin America,Mexico
+ORD-0225,2024-08-30,Quintara Foster,The Invisible Life of Addie LaRue,Books,1,19.99,19.99,Europe,UK
+ORD-0226,2024-08-31,Reginald Morris,Outdoor Dining Set,Home & Garden,1,349.99,349.99,North America,USA
+ORD-0227,2024-09-01,Selene Burton,Ski Jacket,Sports,1,199.99,199.99,Asia-Pacific,Australia
+ORD-0228,2024-09-02,Treyvon Wells,Pleated Skirt,Clothing,2,44.99,89.98,Europe,Germany
+ORD-0229,2024-09-03,Una Reynolds,Amazfit GTR 4,Electronics,1,199.99,199.99,North America,Canada
+ORD-0230,2024-09-04,Vincent Park,Tuesdays with Morrie,Books,4,12.99,51.96,Latin America,Brazil
+ORD-0231,2024-09-05,Winona Harris,Garden Lighting Set,Home & Garden,3,24.99,74.97,Asia-Pacific,Japan
+ORD-0232,2024-09-06,Xavier Coleman,Balance Board,Sports,1,79.99,79.99,Europe,France
+ORD-0233,2024-09-07,Yara Watson,Cropped Jacket,Clothing,1,99.99,99.99,North America,USA
+ORD-0234,2024-09-08,Zach Jenkins,GoPro Max 360,Electronics,1,499.99,499.99,Asia-Pacific,India
+ORD-0235,2024-09-09,Amelia Brown,The Midnight Library,Books,2,16.99,33.98,Europe,UK
+ORD-0236,2024-09-10,Brooks Turner,Step Ladder,Home & Garden,1,59.99,59.99,Latin America,Mexico
+ORD-0237,2024-09-11,Cynthia Foster,Yoga Wheel,Sports,1,34.99,34.99,North America,USA
+ORD-0238,2024-09-12,Duncan Lee,Velvet Blazer,Clothing,1,129.99,129.99,Europe,Germany
+ORD-0239,2024-09-13,Evangeline Moore,Bose SoundLink,Electronics,1,199.99,199.99,Asia-Pacific,Australia
+ORD-0240,2024-09-14,Fritz Nelson,Man's Search for Meaning,Books,3,13.99,41.97,North America,Canada
+ORD-0241,2024-09-15,Greta Hughes,Wheelie Planter,Home & Garden,2,37.99,75.98,Asia-Pacific,Japan
+ORD-0242,2024-09-16,Hugo Martinez,Pickleball Set,Sports,1,69.99,69.99,Europe,UK
+ORD-0243,2024-09-17,Ingra Coleman,Velvet Tracksuit,Clothing,1,79.99,79.99,Latin America,Brazil
+ORD-0244,2024-09-18,Jerome Anderson,Microsoft Surface Laptop,Electronics,1,999.99,999.99,North America,USA
+ORD-0245,2024-09-19,Kristy Brooks,Project Hail Mary,Books,2,21.99,43.98,Europe,France
+ORD-0246,2024-09-20,Lennox Powell,Raised Veggie Bed,Home & Garden,1,99.99,99.99,Asia-Pacific,India
+ORD-0247,2024-09-21,Melisande Turner,Crossfit Gloves,Sports,2,19.99,39.98,Europe,Germany
+ORD-0248,2024-09-22,Nelson Adams,Floral Maxi Skirt,Clothing,2,54.99,109.98,North America,Canada
+ORD-0249,2024-09-23,Olivia Simmons,Beats Studio Pro,Electronics,1,349.99,349.99,Asia-Pacific,Australia
+ORD-0250,2024-09-24,Paul McCarthy,The Subtle Art of Not Giving a F*ck,Books,5,16.99,84.95,Latin America,Mexico
+ORD-0251,2024-09-25,Queenie Foster,Pond Liner,Home & Garden,1,44.99,44.99,Europe,UK
+ORD-0252,2024-09-26,Raina Brown,Fencing Foil,Sports,1,89.99,89.99,North America,USA
+ORD-0253,2024-09-27,Sterling Gray,Turtleneck Sweater,Clothing,2,59.99,119.98,Asia-Pacific,Japan
+ORD-0254,2024-09-28,Tabitha Young,iPad Mini 6,Electronics,1,499.99,499.99,Europe,Germany
+ORD-0255,2024-09-29,Uriah James,Maybe You Should Talk to Someone,Books,1,19.99,19.99,Latin America,Brazil
+ORD-0256,2024-09-30,Venus Coleman,Grow Tent Kit,Home & Garden,1,89.99,89.99,North America,Canada
+ORD-0257,2024-10-01,Wade Robinson,Frisbee Golf Set,Sports,2,34.99,69.98,Asia-Pacific,India
+ORD-0258,2024-10-02,Xara Mills,Velvet Midi Dress,Clothing,1,89.99,89.99,Europe,France
+ORD-0259,2024-10-03,Yosef Shaw,Samsung 65" TV,Electronics,1,1099.99,1099.99,North America,USA
+ORD-0260,2024-10-04,Zara Peterson,The Seven Husbands of Evelyn Hugo,Books,3,18.99,56.97,Europe,UK
+ORD-0261,2024-10-05,Aaron Simmons,Water Feature,Home & Garden,1,129.99,129.99,Asia-Pacific,Australia
+ORD-0262,2024-10-06,Bridget Murray,Pull-Up Bar,Sports,1,49.99,49.99,Latin America,Mexico
+ORD-0263,2024-10-07,Cecil Price,Ribbed Knit Dress,Clothing,2,69.99,139.98,North America,Canada
+ORD-0264,2024-10-08,Delphine Cox,iPhone 15 Plus,Electronics,1,899.99,899.99,Asia-Pacific,Japan
+ORD-0265,2024-10-09,Everett Mitchell,Beautiful World, Where Are You,Books,2,17.99,35.98,Europe,Germany
+ORD-0266,2024-10-10,Faye Jordan,Greenhouse Kit,Home & Garden,1,199.99,199.99,North America,USA
+ORD-0267,2024-10-11,Gordon Allen,Crossfit Rope,Sports,1,39.99,39.99,Latin America,Brazil
+ORD-0268,2024-10-12,Harriet Brooks,Wool Overcoat,Clothing,1,199.99,199.99,Europe,UK
+ORD-0269,2024-10-13,Irving Hamilton,Jabra Evolve2,Electronics,1,379.99,379.99,Asia-Pacific,India
+ORD-0270,2024-10-14,Jade Powell,The Song of Achilles,Books,4,14.99,59.96,North America,USA
+ORD-0271,2024-10-15,Karl Evans,Garden Bench,Home & Garden,1,159.99,159.99,Europe,France
+ORD-0272,2024-10-16,Liana Anderson,Snooker Cue,Sports,1,79.99,79.99,Asia-Pacific,Australia
+ORD-0273,2024-10-17,Marcus Reed,Thermal Joggers,Clothing,2,49.99,99.98,North America,Canada
+ORD-0274,2024-10-18,Nadia Cooper,Xiaomi Smart Band 8,Electronics,1,49.99,49.99,Latin America,Mexico
+ORD-0275,2024-10-19,Owen Brooks,Blood and Guts in High School,Books,1,19.99,19.99,Europe,UK
+ORD-0276,2024-10-20,Petra Williams,Planting Calendar,Home & Garden,1,14.99,14.99,Asia-Pacific,Japan
+ORD-0277,2024-10-21,Quincey Adams,Gymnastics Bar,Sports,1,129.99,129.99,Europe,Germany
+ORD-0278,2024-10-22,Rosemary Taylor,Pleated Blouse,Clothing,2,44.99,89.98,North America,USA
+ORD-0279,2024-10-23,Silas Mitchell,Anker Power Bank,Electronics,2,59.99,119.98,Latin America,Brazil
+ORD-0280,2024-10-24,Tilda Shaw,Lessons in Chemistry,Books,3,19.99,59.97,Asia-Pacific,India
+ORD-0281,2024-10-25,Ulises Barnes,Trellis Panel,Home & Garden,2,29.99,59.98,Europe,France
+ORD-0282,2024-10-26,Vivienne Young,Ankle Weights,Sports,1,24.99,24.99,North America,Canada
+ORD-0283,2024-10-27,Wes Hamilton,Quilted Jacket,Clothing,1,89.99,89.99,Asia-Pacific,Australia
+ORD-0284,2024-10-28,Xanthe Cole,Razer BlackWidow,Electronics,1,139.99,139.99,Europe,UK
+ORD-0285,2024-10-29,Yara Jenkins,The Language of Flowers,Books,2,15.99,31.98,Latin America,Mexico
+ORD-0286,2024-10-30,Zaid Foster,Outdoor Heater,Home & Garden,1,249.99,249.99,North America,USA
+ORD-0287,2024-10-31,Adrianna Carter,Snowshoes,Sports,1,149.99,149.99,Asia-Pacific,Japan
+ORD-0288,2024-11-01,Bruno Nelson,Sherpa Hoodie,Clothing,2,69.99,139.98,Europe,Germany
+ORD-0289,2024-11-02,Celeste Baker,Apple HomePod Mini,Electronics,2,99.99,199.98,North America,Canada
+ORD-0290,2024-11-03,Damien Ross,Circe,Books,1,18.99,18.99,Latin America,Brazil
+ORD-0291,2024-11-04,Elena Foster,Potting Bench,Home & Garden,1,129.99,129.99,Europe,France
+ORD-0292,2024-11-05,Felix Torres,Badminton Shuttlecocks,Sports,6,4.99,29.94,Asia-Pacific,India
+ORD-0293,2024-11-06,Geraldine Adams,Chunky Knit Cardigan,Clothing,2,74.99,149.98,North America,USA
+ORD-0294,2024-11-07,Harold Jenkins,Meta Quest 3,Electronics,1,499.99,499.99,Europe,UK
+ORD-0295,2024-11-08,Ingrid Peterson,The Thursday Murder Club,Books,4,19.99,79.96,Asia-Pacific,Australia
+ORD-0296,2024-11-09,Jakob Miles,Cold Frame,Home & Garden,1,49.99,49.99,Latin America,Mexico
+ORD-0297,2024-11-10,Kris Coleman,Gym Bag,Sports,2,39.99,79.98,Europe,Germany
+ORD-0298,2024-11-11,Larissa Powell,Faux Fur Coat,Clothing,1,169.99,169.99,North America,Canada
+ORD-0299,2024-11-12,Monet Gray,iPhone 16 Pro,Electronics,1,1099.99,1099.99,Asia-Pacific,Japan
+ORD-0300,2024-11-13,Nigel Brooks,The Book Thief,Books,2,15.99,31.98,Europe,UK
+ORD-0301,2024-11-14,Odalys Turner,Snow Shovel,Home & Garden,2,29.99,59.98,North America,USA
+ORD-0302,2024-11-15,Parker Evans,Indoor Cycling Bike,Sports,1,799.99,799.99,Latin America,Brazil
+ORD-0303,2024-11-16,Queenie Harris,Cashmere Gloves,Clothing,3,34.99,104.97,Asia-Pacific,India
+ORD-0304,2024-11-17,Rafael Young,Samsung Galaxy S24 Ultra,Electronics,1,1299.99,1299.99,Europe,France
+ORD-0305,2024-11-18,Selena Rogers,The Midnight Library,Books,1,16.99,16.99,North America,Canada
+ORD-0306,2024-11-19,Tobias Clark,Christmas Wreath,Home & Garden,3,24.99,74.97,Asia-Pacific,Australia
+ORD-0307,2024-11-20,Ula Hamilton,Snowboard Boots,Sports,1,229.99,229.99,Europe,UK
+ORD-0308,2024-11-21,Valentino Morris,Faux Leather Pants,Clothing,1,79.99,79.99,Latin America,Mexico
+ORD-0309,2024-11-22,Wilhelmina Cox,Sony PlayStation 5 Slim,Electronics,1,449.99,449.99,North America,USA
+ORD-0310,2024-11-23,Xerxes Williams,In Five Years,Books,2,16.99,33.98,Europe,Germany
+ORD-0311,2024-11-24,Yolande Patterson,Winter Wreath,Home & Garden,2,19.99,39.98,Asia-Pacific,Japan
+ORD-0312,2024-11-25,Zadie Nelson,Jump Squat Box,Sports,1,89.99,89.99,North America,Canada
+ORD-0313,2024-11-26,Amos Richardson,Oversized Parka,Clothing,1,189.99,189.99,Latin America,Brazil
+ORD-0314,2024-11-27,Bex Watson,Apple AirPods Pro 2,Electronics,1,249.99,249.99,Europe,France
+ORD-0315,2024-11-28,Clio Edwards,The Covenant of Water,Books,3,22.99,68.97,Asia-Pacific,India
+ORD-0316,2024-11-29,Drake Murphy,Log Planter,Home & Garden,1,44.99,44.99,Europe,UK
+ORD-0317,2024-11-30,Elara Burns,Spin Bike,Sports,1,499.99,499.99,North America,USA
+ORD-0318,2024-12-01,Fabian Thomas,Thermal Base Layer,Clothing,2,39.99,79.98,Asia-Pacific,Australia
+ORD-0319,2024-12-02,Gilda Rivera,Samsung Galaxy Watch 6,Electronics,1,299.99,299.99,Latin America,Mexico
+ORD-0320,2024-12-03,Huxley Brooks,Demon Copperhead,Books,2,21.99,43.98,Europe,Germany
+ORD-0321,2024-12-04,Ines Cooper,Outdoor Christmas Tree,Home & Garden,1,89.99,89.99,North America,Canada
+ORD-0322,2024-12-05,Jasper Howard,Ski Helmet,Sports,1,129.99,129.99,Asia-Pacific,Japan
+ORD-0323,2024-12-06,Kaz Martin,Plaid Scarf,Clothing,4,24.99,99.96,Europe,UK
+ORD-0324,2024-12-07,Lena Turner,Nintendo Switch 2,Electronics,1,449.99,449.99,North America,USA
+ORD-0325,2024-12-08,Magnus Lewis,Tomorrow, and Tomorrow,Books,1,19.99,19.99,Latin America,Brazil
+ORD-0326,2024-12-09,Nola Simmons,Garden Fence Kit,Home & Garden,2,39.99,79.98,Asia-Pacific,India
+ORD-0327,2024-12-10,Orion Peterson,Ice Skates,Sports,1,99.99,99.99,Europe,France
+ORD-0328,2024-12-11,Portia Evans,Velvet Midi Skirt,Clothing,2,54.99,109.98,North America,Canada
+ORD-0329,2024-12-12,Quinton Foster,Sony Bravia XR,Electronics,1,1499.99,1499.99,Asia-Pacific,Australia
+ORD-0330,2024-12-13,Reuben Murray,Trust,Books,2,17.99,35.98,Europe,UK
+ORD-0331,2024-12-14,Simona Clark,Decorative Lanterns,Home & Garden,3,18.99,56.97,North America,USA
+ORD-0332,2024-12-15,Troy Rogers,Speed Bag,Sports,1,79.99,79.99,Latin America,Mexico
+ORD-0333,2024-12-16,Uma Foster,Fair Isle Sweater,Clothing,2,84.99,169.98,Asia-Pacific,Japan
+ORD-0334,2024-12-17,Victor Owens,MacBook Pro M3,Electronics,1,1999.99,1999.99,Europe,Germany
+ORD-0335,2024-12-18,Willa James,Happy Place,Books,3,16.99,50.97,North America,Canada
+ORD-0336,2024-12-19,Xion Kelly,Window Box Planter,Home & Garden,2,24.99,49.98,Europe,France
+ORD-0337,2024-12-20,Yuki Nelson,Snowboard,Sports,1,449.99,449.99,Asia-Pacific,India
+ORD-0338,2024-12-21,Zane Parker,Sequin Dress,Clothing,1,99.99,99.99,Latin America,Brazil
+ORD-0339,2024-12-22,Abby Collins,iPad 10th Gen,Electronics,1,449.99,449.99,Europe,UK
+ORD-0340,2024-12-23,Ben Foster,The Hitchhiker's Guide,Books,2,13.99,27.98,North America,USA
+ORD-0341,2024-12-24,Clara Moore,Christmas Light Set,Home & Garden,5,19.99,99.95,Asia-Pacific,Australia
+ORD-0342,2024-12-25,Dave Wilson,Christmas Stocking,Sports,4,9.99,39.96,Europe,Germany
+ORD-0343,2024-12-26,Eva Santiago,Gift Wrap Set,Clothing,6,14.99,89.94,North America,Canada
+ORD-0344,2024-12-27,Frank Hughes,Sony WF-1000XM5,Electronics,1,299.99,299.99,Asia-Pacific,Japan
+ORD-0345,2024-12-28,Grace Allen,Year of Wonders,Books,2,16.99,33.98,Latin America,Mexico
+ORD-0346,2024-12-29,Hiro Tanaka,Mistletoe Bundle,Home & Garden,3,12.99,38.97,Europe,UK
+ORD-0347,2024-12-30,Iris Park,Winter Parka,Sports,1,229.99,229.99,Asia-Pacific,India
+ORD-0348,2024-12-31,Jack Reed,New Year Blazer,Clothing,1,119.99,119.99,North America,USA
+ORD-0349,2024-01-15,Kai Brooks,Mechanical Keyboard,Electronics,1,159.99,159.99,Europe,France
+ORD-0350,2024-01-20,Lara Chen,Comfy Slippers,Clothing,2,29.99,59.98,Asia-Pacific,Japan
+ORD-0351,2024-02-10,Marco Rivera,Hammock Chair,Home & Garden,1,74.99,74.99,Latin America,Mexico
+ORD-0352,2024-02-16,Nina Patel,Spin Shoes,Sports,1,89.99,89.99,Europe,Germany
+ORD-0353,2024-03-03,Oscar Webb,Wireless Charger,Electronics,2,49.99,99.98,North America,USA
+ORD-0354,2024-03-09,Penny Ross,Romance Novel Bundle,Books,3,39.99,119.97,Asia-Pacific,Australia
+ORD-0355,2024-03-16,Quinn Edwards,Herb Planter,Home & Garden,2,22.99,45.98,Europe,UK
+ORD-0356,2024-03-23,Robin Hall,Rowing Gloves,Sports,1,24.99,24.99,Latin America,Brazil
+ORD-0357,2024-04-06,Sarah James,Striped Tee,Clothing,4,19.99,79.96,North America,Canada
+ORD-0358,2024-04-13,Thomas Evans,USB-C Hub,Electronics,2,44.99,89.98,Asia-Pacific,India
+ORD-0359,2024-04-20,Uma Brooks,Agatha Christie Box,Books,1,59.99,59.99,Europe,France
+ORD-0360,2024-04-27,Victor Young,Garden Hose Reel,Home & Garden,1,54.99,54.99,North America,USA
+ORD-0361,2024-05-04,Wendy Parker,Volleyball Knee Pads,Sports,2,17.99,35.98,Asia-Pacific,Japan
+ORD-0362,2024-05-11,Xavier Ross,Silk Tie,Clothing,3,34.99,104.97,Europe,Germany
+ORD-0363,2024-05-18,Yolanda Hart,Smart Speaker,Electronics,1,99.99,99.99,Latin America,Mexico
+ORD-0364,2024-05-25,Zach Nelson,Graphic Novel Pack,Books,2,29.99,59.98,North America,Canada
+ORD-0365,2024-06-01,Alicia Foster,Hanging Baskets,Home & Garden,3,16.99,50.97,Asia-Pacific,Australia
+ORD-0366,2024-06-08,Bob Edwards,Skateboard Pads,Sports,1,29.99,29.99,Europe,UK
+ORD-0367,2024-06-15,Clara James,Denim Jacket,Clothing,1,89.99,89.99,Latin America,Brazil
+ORD-0368,2024-06-22,Dave Turner,Smart Display,Electronics,1,149.99,149.99,North America,USA
+ORD-0369,2024-06-29,Eva Rodriguez,Sci-Fi Bundle,Books,3,44.99,134.97,Europe,France
+ORD-0370,2024-07-06,Frank Kim,Drip Tray,Home & Garden,2,9.99,19.98,Asia-Pacific,Japan
+ORD-0371,2024-07-13,Grace Lewis,Gym Shorts,Sports,4,22.99,91.96,North America,Canada
+ORD-0372,2024-07-20,Henry Adams,Pocket Square Set,Clothing,2,14.99,29.98,Europe,Germany
+ORD-0373,2024-07-27,Iris Chen,Tablet Stand,Electronics,1,34.99,34.99,Latin America,Mexico
+ORD-0374,2024-08-03,Jack Parker,History Books Set,Books,2,54.99,109.98,Asia-Pacific,India
+ORD-0375,2024-08-10,Karen Wilson,Raised Herb Box,Home & Garden,1,39.99,39.99,Europe,UK
+ORD-0376,2024-08-17,Leo Martinez,Track Spikes,Sports,1,109.99,109.99,Latin America,Brazil
+ORD-0377,2024-08-24,Mia Collins,V-Neck Tee,Clothing,5,17.99,89.95,North America,USA
+ORD-0378,2024-08-31,Nate Sullivan,Portable SSD,Electronics,1,89.99,89.99,Asia-Pacific,Australia
+ORD-0379,2024-09-07,Olivia Grant,Philosophy Books,Books,1,34.99,34.99,Europe,France
+ORD-0380,2024-09-14,Paul Kim,Watering System,Home & Garden,1,79.99,79.99,North America,Canada
+ORD-0381,2024-09-21,Queenie Brown,Soccer Shin Guards,Sports,2,14.99,29.98,Asia-Pacific,Japan
+ORD-0382,2024-09-28,Ray Foster,Slim Trousers,Clothing,2,54.99,109.98,Europe,Germany
+ORD-0383,2024-10-05,Sarah Nelson,Noise Machine,Electronics,1,79.99,79.99,Latin America,Mexico
+ORD-0384,2024-10-12,Tim Robinson,Classic Novels Bundle,Books,3,49.99,149.97,North America,USA
+ORD-0385,2024-10-19,Uma Watson,Terracotta Saucers,Home & Garden,4,5.99,23.96,Asia-Pacific,India
+ORD-0386,2024-10-26,Vince Mitchell,Speed Ladder,Sports,1,29.99,29.99,Europe,UK
+ORD-0387,2024-11-02,Wendy Hall,Wool Coat,Clothing,1,249.99,249.99,Latin America,Brazil
+ORD-0388,2024-11-09,Xander Reed,Webcam HD,Electronics,1,79.99,79.99,North America,Canada
+ORD-0389,2024-11-16,Yara Martin,Travel Books,Books,2,27.99,55.98,Europe,France
+ORD-0390,2024-11-23,Zach Wilson,Log Cabin Planter,Home & Garden,1,54.99,54.99,Asia-Pacific,Australia
+ORD-0391,2024-11-30,Aaron Lewis,Rowing Ergometer,Sports,1,999.99,999.99,North America,USA
+ORD-0392,2024-12-07,Beth Harris,Velvet Gloves,Clothing,3,22.99,68.97,Europe,Germany
+ORD-0393,2024-12-14,Carlos Brown,Smart Thermostat,Electronics,1,179.99,179.99,Latin America,Mexico
+ORD-0394,2024-12-21,Diana Kim,Christmas Books Box,Books,4,34.99,139.96,Asia-Pacific,Japan
+ORD-0395,2024-12-28,Eric Foster,Snow Globe Set,Home & Garden,2,29.99,59.98,Europe,UK
+ORD-0396,2024-01-08,Fiona Lewis,Ankle Boots,Sports,1,99.99,99.99,North America,Canada
+ORD-0397,2024-02-14,Gavin Turner,Floral Blouse,Clothing,2,44.99,89.98,Asia-Pacific,India
+ORD-0398,2024-03-22,Hannah Parker,Smart Plug Set,Electronics,3,24.99,74.97,Europe,France
+ORD-0399,2024-04-30,Ivan Young,Self Help Bundle,Books,2,44.99,89.98,North America,USA
+ORD-0400,2024-05-31,Julia Ross,Mushroom Grow Kit,Home & Garden,1,34.99,34.99,Latin America,Brazil
+ORD-0401,2024-06-30,Karl Adams,Resistance Loop Bands,Sports,4,9.99,39.96,Asia-Pacific,Australia
+ORD-0402,2024-07-31,Lily Nelson,Floral Midi Dress,Clothing,1,74.99,74.99,Europe,Germany
+ORD-0403,2024-08-31,Marcus Allen,External HDD 2TB,Electronics,1,79.99,79.99,North America,Canada
+ORD-0404,2024-09-30,Nina Brooks,Business Books Set,Books,3,54.99,164.97,Asia-Pacific,Japan
+ORD-0405,2024-10-31,Oscar Watson,Garden Stepping Stones,Home & Garden,6,7.99,47.94,Europe,UK
+ORD-0406,2024-11-30,Paula Edwards,Knee Brace,Sports,2,19.99,39.98,Latin America,Mexico
+ORD-0407,2024-12-31,Quinn Foster,Festive Jumper,Clothing,3,44.99,134.97,North America,USA
+ORD-0408,2024-01-31,Rose Hamilton,Laptop Bag,Electronics,1,59.99,59.99,Europe,France
+ORD-0409,2024-02-29,Sam Collins,History Book Set,Books,2,49.99,99.98,Asia-Pacific,India
+ORD-0410,2024-03-31,Tara Foster,Potting Soil,Home & Garden,3,12.99,38.97,North America,Canada
+ORD-0411,2024-04-30,Ulric James,Training Cones,Sports,10,4.99,49.90,Latin America,Brazil
+ORD-0412,2024-05-31,Vivienne Brown,Wide-Brim Hat,Clothing,2,34.99,69.98,Asia-Pacific,Australia
+ORD-0413,2024-06-30,Walter Turner,Dash Cam,Electronics,1,129.99,129.99,Europe,UK
+ORD-0414,2024-07-31,Xiulan Watson,True Crime Bundle,Books,2,39.99,79.98,North America,USA
+ORD-0415,2024-08-31,Yusuf James,Garden Scooter,Home & Garden,1,44.99,44.99,Asia-Pacific,Japan
+ORD-0416,2024-09-30,Zara Kelly,Polo Neck Jumper,Sports,2,54.99,109.98,Europe,Germany
+ORD-0417,2024-10-31,Aaron Mitchell,Ring Light,Electronics,1,39.99,39.99,Latin America,Mexico
+ORD-0418,2024-11-30,Bella Quinn,Graphic Novel Set,Books,3,29.99,89.97,North America,Canada
+ORD-0419,2024-12-31,Carmen Stevens,Holiday Planter,Home & Garden,2,22.99,45.98,Asia-Pacific,India
+ORD-0420,2024-01-25,Daryl Howard,Foldable Treadmill,Sports,1,699.99,699.99,Europe,UK
+ORD-0421,2024-02-22,Elisa Reynolds,Puffer Vest,Clothing,1,64.99,64.99,Latin America,Brazil
+ORD-0422,2024-03-28,Felix Knight,Smart Scale,Electronics,1,49.99,49.99,North America,USA
+ORD-0423,2024-04-25,Gina Owens,Mindset Books,Books,2,19.99,39.98,Europe,France
+ORD-0424,2024-05-27,Harold Brooks,Stepping Stones,Home & Garden,4,8.99,35.96,Asia-Pacific,Australia
+ORD-0425,2024-06-28,Iris Turner,Hula Hoop,Sports,1,19.99,19.99,North America,Canada
+ORD-0426,2024-07-29,Jake Roberts,Chino Shorts,Clothing,3,34.99,104.97,Europe,Germany
+ORD-0427,2024-08-26,Karen Sullivan,Smartwatch,Electronics,1,199.99,199.99,Asia-Pacific,Japan
+ORD-0428,2024-09-30,Leo Foster,Thriller Bundle,Books,3,39.99,119.97,Latin America,Mexico
+ORD-0429,2024-10-28,Mia Walker,Seed Starter Kit,Home & Garden,2,16.99,33.98,North America,USA
+ORD-0430,2024-11-29,Nate Phillips,Soccer Cleats,Sports,1,109.99,109.99,Europe,UK
+ORD-0431,2024-12-30,Olivia King,Party Dress,Clothing,1,119.99,119.99,Asia-Pacific,India
+ORD-0432,2024-01-18,Peter Davis,USB Webcam,Electronics,1,69.99,69.99,Latin America,Brazil
+ORD-0433,2024-02-20,Queenie Turner,Literary Fiction,Books,2,24.99,49.98,Europe,France
+ORD-0434,2024-03-15,Rachel Williams,Garden Wall Light,Home & Garden,2,32.99,65.98,North America,Canada
+ORD-0435,2024-04-12,Sam Lewis,Yoga Strap,Sports,3,12.99,38.97,Asia-Pacific,Australia
+ORD-0436,2024-05-09,Tina Brooks,Silk Scarf,Clothing,1,39.99,39.99,Europe,UK
+ORD-0437,2024-06-06,Ulrich James,Mechanical Mouse,Electronics,1,59.99,59.99,North America,USA
+ORD-0438,2024-07-04,Vera Hardy,Children's Books,Books,5,9.99,49.95,Asia-Pacific,Japan
+ORD-0439,2024-08-02,Wade Coleman,Window Boxes,Home & Garden,3,18.99,56.97,Europe,Germany
+ORD-0440,2024-09-01,Xander Grant,Gymnastics Mat,Sports,1,79.99,79.99,Latin America,Mexico
+ORD-0441,2024-10-03,Yara Simmons,Linen Trousers,Clothing,2,59.99,119.98,North America,Canada
+ORD-0442,2024-11-01,Zach Sullivan,Streaming Stick,Electronics,1,49.99,49.99,Asia-Pacific,India
+ORD-0443,2024-12-01,Aaron Kim,Fantasy Bundle,Books,2,34.99,69.98,Europe,UK
+ORD-0444,2024-01-22,Beth Collins,Bird Nesting Box,Home & Garden,1,19.99,19.99,Latin America,Brazil
+ORD-0445,2024-02-26,Carlos Evans,Hiking Backpack,Sports,1,129.99,129.99,Europe,France
+ORD-0446,2024-03-25,Diana Brooks,Lace Blouse,Clothing,1,49.99,49.99,North America,USA
+ORD-0447,2024-04-22,Eric Turner,Smart Bulb Set,Electronics,4,14.99,59.96,Asia-Pacific,Australia
+ORD-0448,2024-05-20,Fiona Watson,Classic Poetry,Books,3,12.99,38.97,Europe,Germany
+ORD-0449,2024-06-17,George Parker,Tool Box,Home & Garden,1,59.99,59.99,North America,Canada
+ORD-0450,2024-07-15,Hannah Foster,Skipping Rope,Sports,2,12.99,25.98,Asia-Pacific,Japan
+ORD-0451,2024-08-12,Ivan Collins,Trench Skirt,Clothing,1,69.99,69.99,Latin America,Mexico
+ORD-0452,2024-09-10,Jade Owens,Wireless Earbuds,Electronics,1,149.99,149.99,Europe,UK
+ORD-0453,2024-10-08,Karl Hayes,Mystery Box Set,Books,2,44.99,89.98,North America,USA
+ORD-0454,2024-11-06,Lily Morgan,Topsoil Bag,Home & Garden,5,11.99,59.95,Asia-Pacific,India
+ORD-0455,2024-12-04,Marcus Grant,Snowshoes Pro,Sports,1,199.99,199.99,Europe,France
+ORD-0456,2024-01-29,Nina Lewis,Tailored Trousers,Clothing,2,74.99,149.98,North America,Canada
+ORD-0457,2024-02-27,Oscar Burns,Bluetooth Speaker,Electronics,1,79.99,79.99,Latin America,Brazil
+ORD-0458,2024-03-26,Paula Simpson,Science Fiction Books,Books,3,19.99,59.97,Asia-Pacific,Australia
+ORD-0459,2024-04-23,Quinn Williams,Decorative Pots,Home & Garden,3,16.99,50.97,Europe,UK
+ORD-0460,2024-05-21,Rachel Turner,Agility Ladder,Sports,1,24.99,24.99,North America,USA
+ORD-0461,2024-06-18,Samuel Brooks,Summer Shirt,Clothing,3,32.99,98.97,Asia-Pacific,Japan
+ORD-0462,2024-07-16,Tara Evans,Smart TV Box,Electronics,1,99.99,99.99,Europe,Germany
+ORD-0463,2024-08-14,Ulric Martin,Cooking Books Set,Books,2,32.99,65.98,Latin America,Mexico
+ORD-0464,2024-09-12,Vera Nelson,Wooden Planter,Home & Garden,1,49.99,49.99,North America,Canada
+ORD-0465,2024-10-10,Wade Griffin,Fencing Mask,Sports,1,59.99,59.99,Asia-Pacific,India
+ORD-0466,2024-11-08,Xena Mason,Ribbed Turtleneck,Clothing,2,44.99,89.98,Europe,France
+ORD-0467,2024-12-06,Yasmine Tyler,Chromebook,Electronics,1,299.99,299.99,North America,USA
+ORD-0468,2024-01-26,Zach Perry,Travel Memoir,Books,1,21.99,21.99,Asia-Pacific,Australia
+ORD-0469,2024-02-23,Aaron Hill,Pond Basket,Home & Garden,2,14.99,29.98,Europe,Germany
+ORD-0470,2024-03-21,Beth Murphy,Folding Bike,Sports,1,399.99,399.99,Latin America,Brazil
+ORD-0471,2024-04-18,Carlos Wood,Casual Blazer,Clothing,1,109.99,109.99,North America,Canada
+ORD-0472,2024-05-16,Diana Jordan,Smart Doorbell,Electronics,1,199.99,199.99,Asia-Pacific,Japan
+ORD-0473,2024-06-13,Eric Shaw,Cookbook Set,Books,2,44.99,89.98,Europe,UK
+ORD-0474,2024-07-11,Fiona Cooper,Grow Light,Home & Garden,1,64.99,64.99,North America,USA
+ORD-0475,2024-08-09,Gavin Anderson,Tennis Bag,Sports,1,49.99,49.99,Asia-Pacific,India
+ORD-0476,2024-09-07,Hannah Rivera,Denim Mini Skirt,Clothing,2,39.99,79.98,Europe,France
+ORD-0477,2024-10-05,Ivan Sullivan,Smart Monitor,Electronics,1,399.99,399.99,North America,Canada
+ORD-0478,2024-11-03,Jake Ward,Horror Books Set,Books,3,24.99,74.97,Asia-Pacific,Australia
+ORD-0479,2024-12-02,Karen Fisher,Fairy Lights Set,Home & Garden,4,12.99,51.96,Europe,UK
+ORD-0480,2024-01-30,Leo Watson,Canoe Paddle,Sports,1,79.99,79.99,Latin America,Mexico
+ORD-0481,2024-02-28,Mia Brooks,Summer Skirt,Clothing,3,29.99,89.97,North America,USA
+ORD-0482,2024-03-30,Nathan Young,HDMI Switch,Electronics,1,29.99,29.99,Europe,Germany
+ORD-0483,2024-04-28,Ophelia Jackson,Creative Writing Books,Books,2,19.99,39.98,Asia-Pacific,Japan
+ORD-0484,2024-05-26,Percy Coleman,Edging Shears,Home & Garden,1,32.99,32.99,Latin America,Brazil
+ORD-0485,2024-06-24,Quintessa Lewis,Hockey Stick,Sports,1,79.99,79.99,North America,Canada
+ORD-0486,2024-07-22,Rosa Mitchell,Printed Tee,Clothing,4,19.99,79.96,Asia-Pacific,India
+ORD-0487,2024-08-20,Sebastien Hall,Smart Projector,Electronics,1,499.99,499.99,Europe,France
+ORD-0488,2024-09-18,Tamara Reed,Finance Books,Books,2,29.99,59.98,North America,USA
+ORD-0489,2024-10-16,Ulani Berry,Tree Stump Planter,Home & Garden,1,39.99,39.99,Asia-Pacific,Australia
+ORD-0490,2024-11-14,Vincent Roberts,Polo Boots,Sports,1,149.99,149.99,Europe,Germany
+ORD-0491,2024-12-12,Wanda Sullivan,Christmas Jumper,Clothing,3,39.99,119.97,Latin America,Mexico
+ORD-0492,2024-01-27,Xavier Ross,Smart Glasses,Electronics,1,349.99,349.99,North America,Canada
+ORD-0493,2024-02-25,Yara Foster,Young Adult Bundle,Books,4,14.99,59.96,Asia-Pacific,Japan
+ORD-0494,2024-03-24,Zeke Robertson,Gravel Garden Kit,Home & Garden,1,69.99,69.99,Europe,UK
+ORD-0495,2024-04-21,Amara Webb,Lacrosse Stick,Sports,1,89.99,89.99,Latin America,Brazil
+ORD-0496,2024-05-19,Boris Chen,Maxi Cardigan,Clothing,2,64.99,129.98,North America,USA
+ORD-0497,2024-06-16,Carmen Hill,Meta Ray-Ban Glasses,Electronics,1,299.99,299.99,Asia-Pacific,India
+ORD-0498,2024-07-14,Dominic Stone,Poetry Collection,Books,3,12.99,38.97,Europe,France
+ORD-0499,2024-08-11,Elara Murray,Outdoor Storage Box,Home & Garden,1,89.99,89.99,North America,Canada
+ORD-0500,2024-09-09,Felix Grant,Speed Skates,Sports,1,139.99,139.99,Asia-Pacific,Australia
